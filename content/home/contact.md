@@ -26,7 +26,7 @@ content:
   coordinates:
     latitude: '33.7904'
     longitude: '-84.3265'
-  directions: Reception located on the 4th floor of the Math and Science Center
+  directions: 4th floor of the Math and Science Center
 
   #contact_links:
   #  - icon: comments

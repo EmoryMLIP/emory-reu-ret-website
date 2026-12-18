@@ -14,21 +14,32 @@ main:
   - name: People
     url: people/
     weight: 30
+  - name: 2026
+    url: summer2026/
+    weight: 33
+  - name: Past Years
+    identifier: past-years
+    weight: 34
   - name: 2025
     url: summer2025/
-    weight: 34
+    parent: past-years
+    weight: 35
   - name: 2024
     url: summer2024/
-    weight: 35
+    parent: past-years
+    weight: 36
   - name: 2023
     url: summer2023/
-    weight: 40
+    parent: past-years
+    weight: 37
   - name: 2022
     url: summer2022/
-    weight: 50  
+    parent: past-years
+    weight: 38
   - name: 2021
     url: summer2021/
-    weight: 60	
+    parent: past-years
+    weight: 39
   - name: Publications
     url: publications/
     weight: 70

@@ -10,7 +10,7 @@ Our site emphasizes developing research and professional skills that enable part
 Each summer, our site trains  at least twelve undergraduates for eight weeks.
 The participants are mentored by faculty members from the [Department of Mathematics](http://math.emory.edu/home/) and the [Department of Computer Science](http://cs.emory.edu/home/).
 
-We recruit students nationwide, focusing strongly on underrepresented groups and students enrolled in colleges with limited research opportunities in this area.  
+We recruit students nationwide.
 
 ## How does it work?
 

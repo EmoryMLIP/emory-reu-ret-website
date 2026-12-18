@@ -15,7 +15,7 @@ content:
     exclude_featured: false
     exclude_future: false
     publication_type: ""
-    tag: "Summer 2023"
+    tag: "Summer 2025"
   offset: 0
   order: desc
   page_type: projects

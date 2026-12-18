@@ -8,6 +8,8 @@ tags: ["Summer 2025"]
 # authors: []
 ---
 
+This project was completed by **Mingke Tian** and **Eric Zou** under the mentorship of **Yuanzhe Xi** as part of the 2025 Emory REU program.
+
 ![Reconstruction results](img/reconstruction.png "Figure 1: Reconstruction results from joint ptychography and fluorescence framework. Source: Adapted from D. J. Vine et al., Simultaneous X-ray fluorescence and ptychographic microscopy of Cyclotella meneghiniana, 2012.")
 
 ## Ptychographic Reconstruction Part
