@@ -4,15 +4,17 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Project Overview
 
-This is the source repository for the Emory REU/RET Computational Mathematics for Data Science website (www.math.emory.edu/site/cmds-reuret). The site is built using Hugo static site generator with the Wowchemy Research Group template and deployed to the Emory Math/CS server.
+This is the source repository for the Emory REU Computational Mathematics for Data Science website (www.math.emory.edu/site/cmds-reuret; the program included an RET site from 2021 to 2023). The site is built using Hugo static site generator with the Wowchemy Research Group template.
+
+Site leads: Levon Nurbekyan and Matthias Chung. `README.md` has the maintainer guide, including the season turnover checklist.
 
 ## Development Commands
 
 ### Local Development
 ```bash
 # Install Hugo (required for development)
-# On macOS: brew install hugo
-# Version used in production: 0.80.0 (see netlify.toml)
+# On macOS: brew install hugo go
+# Tested version: 0.148.2 extended (see netlify.toml); the theme needs >= 0.119.0
 
 # Serve site locally with live reload
 hugo server
@@ -28,16 +30,11 @@ hugo --gc --minify --buildFuture
 ```
 
 ### Publishing
-The `publish.sh` script uploads the built site to the Math/CS server. This requires:
-- SSH access to lab0z.mathcs.emory.edu as lruthot
-- The site must be built first (generates `public/` directory)
-- Only Lars can perform the final deployment step
+`publish.sh` builds the site into a clean `public/`, lists every change, and syncs after the user types "yes". The sync deletes remote files that are not part of the build (except `.htaccess`). The destination comes from the untracked file `.publish.env` (see `README.md`).
 
-```bash
-# Build and publish (requires proper SSH credentials)
-hugo --gc --minify
-./publish.sh
-```
+Do not run `publish.sh` unless the user asks for a deployment, and never answer its prompt without showing them the listing.
+
+This repository is public. Keep server names, paths, account names and internal planning out of files, commit messages and pull requests.
 
 ## Architecture
 
@@ -45,21 +42,17 @@ hugo --gc --minify
 
 The site follows Hugo's standard structure with three primary areas for regular updates:
 
-**1. Authors (`content/authors/`)**
-- Each person has a subdirectory (named by username)
-- Contains `_index.md` with frontmatter (YAML between `---` markers) defining:
-  - Personal info (name, role, bio, interests, education)
-  - Organizations/affiliations
-  - Social links (email, Twitter, Google Scholar, GitHub, ORCID, etc.)
-  - `user_groups` field determines where they appear (Mentors, Students, Teachers, etc.)
-- Include profile photo as `avatar.jpg` or `avatar.png` in same directory
+**1. People (`content/people/`)**
+- `leadership.md` (site leads), `currentmentors.md`, `mentors.md` (previous mentors): plain lists, one line per person
+- `YYYY-participants.md`: student lists
+- `weight` sets the order of the sections
+- `content/authors/` holds short stub pages that keep old `/author/...` links working. Do not add new ones or extend them with bios.
 
 **2. Projects (`content/projects/`)**
 - Named by year and topic (e.g., `2022-ozone`, `2023-fast-and-fair`)
 - Each contains `index.md` with frontmatter:
   - `title`, `date`, `summary`, `tags`, `authors`
   - `draft: true/false` controls visibility
-  - `featured: true/false` for homepage display
   - `weight` for ordering
 - Can include media files (images, PDFs, videos) in project directory
 
@@ -67,8 +60,8 @@ The site follows Hugo's standard structure with three primary areas for regular 
 - Each year has dedicated directory with:
   - `cohort.md` - participant information
   - `dates.md` - program timeline
-  - `projects.md` - links to that year's projects
-  - `theme.md` - visual theme settings
+  - `projects.md` - widget that lists projects by tag
+  - `theme.md` - research theme of the season
 
 **4. Home Page (`content/home/`)**
 - Widget-based homepage using markdown files:
@@ -88,7 +81,7 @@ The site follows Hugo's standard structure with three primary areas for regular 
 - `languages.yaml` - localization settings
 
 The site uses:
-- Hugo version 0.80.0 (production)
+- Hugo version 0.148.2 extended
 - Wowchemy/Hugo themes v5 modules
 - Go modules for dependency management (see `go.mod`)
 
@@ -111,28 +104,21 @@ These are gitignored and should never be committed.
 
 ## Key Workflows
 
-### Adding a New Person
+### Listing a Mentor
 
-1. Copy an existing author directory that matches the role
-2. Rename to new username (should match `authors` field in frontmatter)
-3. Update `_index.md` with person's information
-4. Add profile photo as `avatar.jpg` or `avatar.png`
-5. Set correct `user_groups` (Mentors, Students, Teachers, etc.)
+Add one line to the right file in `content/people/`: `- [Name](https://their-website)`, or `- Name` if they have no website. No titles, bios or photos. When a season ends, move its mentors to `mentors.md`.
 
 ### Adding a New Project
 
 1. Create directory in `content/projects/` named `YEAR-topic`
 2. Create `index.md` with frontmatter (copy from existing project)
 3. Set `draft: false` when ready to publish
-4. Add to appropriate summer cohort's `projects.md`
-5. Set `featured: true` if it should appear on homepage
+4. Set `tags: ["Summer YYYY"]` so it appears on that season's page
+5. The homepage shows the projects whose tag matches `tag` in `content/home/featured.md`
 
 ### Updating Summer Cohort
 
-1. Create new `content/summerYYYY/` directory
-2. Copy structure from previous year
-3. Update `cohort.md`, `dates.md`, `projects.md`
-4. Link projects using tags: `tags: ["Summer YYYY"]`
+Follow "Season turnover checklist" in `README.md`. Projects appear on a season page through `tags: ["Summer YYYY"]`.
 
 ### Editing Homepage Content
 
@@ -147,7 +133,8 @@ Edit markdown files in `content/home/`:
 - **Taxonomies**: Use `tags`, `authors`, and `categories` to connect content
 - **Permalinks**: Authors, tags, categories have custom URL structures (see `config.yaml`)
 - **Math Support**: Enabled via Wowchemy features (can use LaTeX in markdown). **IMPORTANT**: Escape underscores as `\_` in LaTeX to prevent markdown from interpreting them as italics. This is critical when multiple math expressions with subscripts appear on the same line or in display equations with many subscripts. For example, use `$\mathbf{A}\_{\text{opt}}^r$` instead of `$\mathbf{A}_{\text{opt}}^r$`
-- **Deployment**: Final publishing to production requires SSH access as lruthot
+- **Deployment**: See Publishing
+- **`content/README.md`**: For maintainers only; excluded from the site by `ignoreFiles`
 - **Theme**: Based on Wowchemy Research Group template - avoid modifying theme files directly
 
 ## Content Format

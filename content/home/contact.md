@@ -15,7 +15,7 @@ subtitle:
 content:
   # Contact (edit or remove options as required)
 
-  email: lruthotto@emory.edu
+  email: levon.nurbekyan@emory.edu
   address:
     street: 400 Dowman Dr
     city: Atlanta

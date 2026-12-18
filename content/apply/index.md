@@ -5,33 +5,32 @@ widget: blank
 
 # Information for Applicants
 
-Our site provides several funded summer research opportunities for undergraduate students.
-For summer 2026, applications can be submitted via [ETAP](https://etap.nsf.gov/award/7517/opportunity/11727).
-We will begin reviewing applications on February 1 and all applications received by March 1 will receive full consideration. Until we finalize the roster (usually by early April) we will not decline qualified applicants.
+**Applications for summer 2026 are closed.** Information about summer 2027 will be posted on this page. The program is subject to funding.
+
+Do you have questions? Please contact Dr. Levon Nurbekyan at [levon.nurbekyan@emory.edu](mailto:levon.nurbekyan@emory.edu).
+
+The sections below describe the 2026 program. The terms of a future program may differ.
 
 ## Eligibility
 
 Students must be enrolled in an undergraduate program at a US institution during the summer and must not graduate before the end of the program.
 
-Participants must be US citizens or permanent residents due to NSF funding requirements. 
+Participants must be US citizens, US nationals, or permanent residents due to NSF funding requirements.
 
-We expect participants to be fully available in-person during our  REU phase and on campus for eight weeks during the summer. This year's program will be held from June 15 until August 7.
+Participants must be on campus, in person and full time, for all eight weeks. The 2026 program dates were June 15 to August 7, 2026.
 
-## Expectations and Pre-Requisites
+## Expectations and Prerequisites
 
-The research projects are designed to be accessible to participants with a strong working knowledge in Linear Algebra, Vector Calculus, Differential Equations and elementary programming experience. This can either be from past courses, courses students are enrolled in during the Spring term, or from independent studies. To help participants learn other project-specific materials, our site includes a comprehensive research training plan and our mentors are experienced and accessible to explain more advanced materials.
+The research projects are designed for participants with a strong working knowledge of Linear Algebra, Vector Calculus, and Differential Equations, and with elementary programming experience. This can come from past courses, courses taken during the spring term, or independent study. Some projects may have other prerequisites, which are listed on the project pages. Our site includes a research training plan to help participants learn project-specific material, and our mentors are available to explain more advanced topics.
 
 Our activities include professional development, a weekly lunch seminar, and social dinners. Past participants have also often organized trips in the Atlanta area.
 
+## Stipend (2026)
 
-## Stipend Information
+Supported students received a stipend of 5,600 USD, travel support of up to 800 USD to and from Emory, and free on-campus housing.
 
-Supported students will receive a stipend of 5,600 USD, travel support of up to 800 USD to and from Emory, and free on-campus accommodations.
+## Housing (2026)
 
-## Housing
+Participants were housed on Emory's Clairmont Campus through the Summer Intern Housing Program (SIHP). The [SIHP housing page](https://sihp.emory.edu/housing/index.html) describes the facilities. We shared an application link for housing in April. Students were asked to arrive on the Sunday before the program and to move out on the Saturday after it.
 
-Participants will be housed on Emory’s beautiful Clairmont Campus. You can find a full description of the facilities [here](https://sihp.emory.edu/housing/index.html). We share an application link in April so everyone can register on time. Ideally, participants should arrive on the Sunday before the start of the program and move out on the Saturday after the program.
-
-Participants will generally be housed in 4-bedroom apartments. Every participant will have their own bedroom and bathrooms, kitchen, and living room will be shared. The SIHP will take care of room assignments. As much as possible, you will live with other students from this site but there may be one or two apartments that are mixed with summer students from other programs.
-
-
+Participants were generally assigned to 4-bedroom apartments. Every participant had a private bedroom. The kitchen and living room were shared. The 4-bedroom apartments have two full bathrooms. SIHP assigned the rooms. As much as possible, participants lived with other students from our program, but one or two apartments could include summer students from other programs.

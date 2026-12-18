@@ -16,7 +16,7 @@ tags: ["Summer 2025"]
 
 ### Introduction
 
-We're farmers, and we have a big problem! Every spring, the rabbit population skyrockets, decimating our crops, which means we don't have quite enough food to feed everyone. We could douse the crops in rabbit-killing pesticides, but unfortunately, we actually care about the environment and its inhabitants---particularly the local population of wolves. Negatively impacting the rabbit population too much depletes their food source, and could drive both populations to extinction. So, as much as possible, how can we preserve the local ecosystem *and* reduce the bunny boom? You may find this video illuminating: [Poster Blitz Video](https://drive.google.com/file/d/1Trk_DmEuz1xbErP1mdDC6G8aOCIjqAA1/view?usp=sharing)
+We're farmers, and we have a big problem! Every spring, the rabbit population skyrockets, decimating our crops, which means we don't have quite enough food to feed everyone. We could douse the crops in rabbit-killing pesticides, but unfortunately, we actually care about the environment and its inhabitants---particularly the local population of wolves. Negatively impacting the rabbit population too much depletes their food source, and could drive both populations to extinction. So, as much as possible, how can we preserve the local ecosystem *and* reduce the bunny boom?
 
 ### Very Educated Guessing
 
@@ -36,7 +36,7 @@ Of course, in the real world, we don't know what these governing parameters are!
 
 We assume that our parameters are fixed unknowns. We want to minimize the distance between the output of our model and the data we are observing, measured with the Ordinary Least Squares (OLS) Estimator:
 
-$$\theta_{OLS} = \text{argmin}_{\theta}\sum_{i= 1}^N(F(x_i;\theta)-d_i)^2,$$
+$$\theta_{OLS} = \text{argmin}\_{\theta}\sum\_{i= 1}^N(F(x_i;\theta)-d_i)^2,$$
 
 where $\theta$ is parameter vector $[\theta_1,\theta_2,\theta_3,\theta_4,x_0,y_0]$, $F(x;\theta)$ is our model, and $d$ is our data.
 

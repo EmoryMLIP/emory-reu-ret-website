@@ -3,11 +3,11 @@ title: 'Automatic Differentiation for Image Registration'
 date: 2024-07-08
 featured: true
 weight : 20
-summary: ''
+summary: 'Image registration is the problem of finding a transformation which best "aligns" one image with another image.'
 tags: ["Summer 2024"]
 # authors: [lruthotto]
 ---
-This blog post was written by Cash Cherry, Warin Watson, and Rachelle Lang and published with minor edits. The team was advised by [Lars Ruthotto](https://www.math.emory.edu/~lruthot/). In addition to this post, the team has also given a [midterm presentation](), filmed a [poster blitz video](https://youtu.be/8O9S8zm2N-E), created a [poster](/resources/Image_Registration_Poster.png) and written a [manuscript](../../publications/watson-et-al-2024/). 
+This blog post was written by Cash Cherry, Warin Watson, and Rachelle Lang and published with minor edits. The team was advised by [Lars Ruthotto](https://www.math.emory.edu/~lruthot/). In addition to this post, the team has also filmed a [poster blitz video](https://youtu.be/8O9S8zm2N-E), created a [poster](resources/Image_Registration_Poster.pdf) and written a [manuscript](../../publications/watson-et-al-2024/). 
 
 
 ## Image Registration

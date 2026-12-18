@@ -3,7 +3,7 @@ title: 'Improving VAEs with Normalizing Flows'
 date: 2024-07-01
 featured: true
 weight : 20
-summary: ''
+summary: 'Variational Autoencoders (VAEs) have emerged as powerful deep generative models in recent years. Our project aims to improve the expressiveness of VAEs by incorporating different types of normalizing flows, specifically Inverse Autoregressive Flows (IAFs) and Partially Convex Potential Maps (PCP-Maps).'
 tags: ["Summer 2024"]
 # authors: [dverma]
 ---

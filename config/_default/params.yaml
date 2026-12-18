@@ -18,7 +18,7 @@ marketing:
     site_type: Organization
     local_business_type: ''
     org_name: 'Emory University'
-    description: ' Emory REU/RET Computational Mathematics for Data Science'
+    description: 'Emory REU Computational Mathematics for Data Science'
     twitter: ''
   analytics:
     google_analytics: ''
@@ -43,7 +43,7 @@ header:
 
 footer:
   copyright:
-    notice: '© {year}  Emory REU/RET Computational Mathematics for Data Science {license}'
+    notice: '© {year} Emory REU Computational Mathematics for Data Science {license}'
     license:
       enable: true
       allow_derivatives: false

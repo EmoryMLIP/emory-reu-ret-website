@@ -7,6 +7,6 @@ title : Important Dates
 
 | Date | Event |
 | -----| ----- |
-| March 1 | [Application deadline](https://etap.nsf.gov/award/7517/opportunity/11727) |
-| June 15 | On-campus REU phase begins |
-| August 7 | Last day of on-campus phase |
+| March 1, 2026 | Application deadline (closed) |
+| June 15, 2026 | First day of the on-campus program |
+| August 7, 2026 | Last day of the on-campus program |

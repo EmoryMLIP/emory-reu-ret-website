@@ -34,7 +34,8 @@ publication_types:
 - 1
 abstract: 'It is well-established that graph neural networks (GNNs) can effectively model networked data in a variety of fields. However, whether GNNs can outperform traditional shallow graph classification models such as graph kernels for brain network analysis remains unclear. To this end, we analyze different approaches for modeling brain networks, including graph kernel based SVM, basic GNNs and kernelized GNNs. These models are designed to aid in the analysis of diseases and mental disorders such as bipolar disorder, human immunodeficiency virus (HIV), post-traumatic stress disorder (PTSD), and depression. In particular, we conduct experiments with three methods: kernelized support vector machines (SVM), message passing graph neural networks (MPGNNs), and kernel graph neural networks (KerGNN). We conclude that 1) deep models (GNNs) generally outperform shallow models (SVM) and 2) models considering specific graph motifs do not seem to significantly improve performance. We also identify other graph kernels and GNN frameworks that show promise in motivating further research in brain network analysis.'
 pages : 6 pages
-publication: '*Proceedings of the Workshop on Neural Network Models for Brain Connectome Analysis: The IEEE International Conference on Big Data (BigData-BrainNN*'
+doi: '10.1109/BigData55660.2022.10020640'
+publication: '2022 IEEE International Conference on Big Data (Big Data), pp. 4962-4967'
 url_pdf : 'https://www.cs.emory.edu/~jyang71/files/reu2022.pdf'
 ---
 

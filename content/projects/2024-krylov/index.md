@@ -3,12 +3,12 @@ title: 'Efficient Processing of Image Sequences with Krylov Subspace Recycling'
 date: 2024-07-08
 featured: true
 weight : 20
-summary: ''
+summary: 'The image deblurring problem can be framed as a least-squares problem. This project processes sequences of blurred images efficiently by recycling Krylov subspaces.'
 tags: ["Summer 2024"]
 # authors: [lonisk]
 ---
 
-This blog post was written by Clara Armstrong, Olivia Kallay, and Srijon Sarkar and published with minor edits. The team was advised by [Lucas Onisk](../author/lucas-onisk). In addition to this post, the team has also given a [midterm presentation](), filmed a [poster blitz video](), created a [poster]() and written a [manuscript](). 
+This blog post was written by Clara Armstrong, Olivia Kallay, and Srijon Sarkar and published with minor edits. The team was advised by [Lucas Onisk](https://sites.google.com/view/lucas-onisk/home).
 
 ## Background
 

@@ -1,48 +1,120 @@
-# Emory REU/RET Computational Mathematics for Data Science Website
+# Emory REU Computational Mathematics for Data Science Website
 
-This repository holds the source files for our [REU/RET website](www.math.emory.edu/site/cmds-reuret)
+This repository holds the source files of the [REU website](https://www.math.emory.edu/site/cmds-reuret/). [Hugo](https://gohugo.io/) turns the files into web pages. A maintainer then uploads the pages with `publish.sh`. Pushing to GitHub does not change the live site.
 
-From the files in this repository, the website is generated using [hugo](https://gohugo.io/), and then uploaded to the Math/CS server. This last step can only be performed by Lars.  
+The site is led by Levon Nurbekyan and Matthias Chung. From 2021 to 2023 the program also included a Research Experiences for Teachers (RET) site, which is why "ret" remains in some names and links.
 
-## Quick overview
+## Suggesting a change
 
-The structure of this repository is close the general guidelines of a hugo website. Except for the three folders below, most of the directories control the template and do not to be changed on a regular basis. 
- 
-1. [content](https://github.com/EmoryMLIP/emory-reu-ret-website/tree/master/content) contains markup files that have the actual content in them. This folder is broken down into several subfolders corresponding to the different pages on our website.
-1. [static/img](https://github.com/EmoryMLIP/emory-reu-ret-website/tree/master/static/media) holds data such as images (please make sure to reduce the file size as much as possible before adding images here)
-1. [config](https://github.com/EmoryMLIP/emory-reu-ret-website/tree/master/config) is where parameters for the website are configured. You probably won't have to edit any file in this folder.
+Students and mentors can fix a page without installing anything. Open the file on GitHub, edit it in the browser, and submit a pull request. A maintainer merges it and publishes the site. For urgent changes, email levon.nurbekyan@emory.edu.
 
-When you generate the website locally, you will also see that the folders `public` and `resources` will be generated. Please do not add those folders to the repository.
+## Maintaining the site
 
-## How do I edit a page?
+### Access
 
-Let's assume you want to add more details about your project, fix a typo, update your name, or add a reference and description of your new paper. All these things happen mostly in the [contents](https://github.com/EmoryMLIP/emory-reu-ret-website/tree/master/contents)  folder. You have several options to edit the pages:
+Maintainers need write access to this repository and permission to publish. Ask the site leads for both, and for the publishing settings described below.
 
-1. When you are logged in with your github account, navigate in your browser to the file you want to edit and do the changes online. Most likely you will not have push-access to the repository but you should add a pull-request. Your changes will then be merged and updated on the website when that is re-generated. If you made any change that is urgent, please email lruthotto@emory.edu. 
-2. For major changes, it may be best to work locally and do some testing in between. Best way is to fork this repository, clone it to your computer and work on the changes until they are ready. When you are done, push your changes and add a pull-request here. 
+### Install
 
+On macOS with [Homebrew](https://brew.sh/):
 
-## Requirements
+```bash
+brew install hugo go git
+git clone https://github.com/EmoryMLIP/emory-reu-ret-website.git
+cd emory-reu-ret-website
+```
 
-You will need to use your Github account to do any changes. Also, to work on the website locally, you will need
+On other systems, see the [Hugo installation guide](https://gohugo.io/installation/) and choose the **extended** edition. Version 0.148.2 is tested. The theme needs at least 0.119.0. Hugo uses Go to download the theme on the first build.
 
-1. A git client (SourceTree, Github Desktop, or command line)
-1. The hugo software must be [installed](https://gohugo.io/getting-started/installing/). On MacOS, I found it convenient to install it using [Homebrew](https://brew.sh/) to preview the website. If you have found a convenient way to install it on Windows PCs, please share it here. 
-1. A text editor. Any will work, but it is useful to have one that supports Markdown such as Jupyter, RStudio, PyCharm, ...
+### Preview
 
- 
-## About the Wowchemy Template and Getting Started
+```bash
+hugo server
+```
 
-Our website uses the research group template by  [**Wowchemy**](https://wowchemy.com).  [Check out the latest demo](https://research-group.netlify.app/) of what you'll get in less than 5 minutes, or [view the showcase](https://wowchemy.com/user-stories/) to get ideas.
+Open the address it prints. The page reloads when you save a file. Posts dated in the future stay hidden unless you add `--buildFuture`.
 
-- 👉 [**Get Started**](https://wowchemy.com/templates/)
-- 📚 [View the **documentation**](https://wowchemy.com/docs/)
-- 💬 [Chat with the **Wowchemy community**](https://discord.gg/z8wNYzb) or [**Hugo community**](https://discourse.gohugo.io)
-- 🐦 Twitter: [@wowchemy](https://twitter.com/wowchemy) [@GeorgeCushen](https://twitter.com/GeorgeCushen) [#MadeWithWowchemy](https://twitter.com/search?q=(%23MadeWithWowchemy%20OR%20%23MadeWithAcademic)&src=typed_query)
-- 💡 [Request a **feature** or report a **bug** for _Wowchemy_](https://github.com/wowchemy/wowchemy-hugo-modules/issues)
-- ⬆️ **Updating Wowchemy?** View the [Update Guide](https://wowchemy.com/docs/update/) and [Release Notes](https://wowchemy.com/updates/)
+### Where things are
 
+| Content | Location |
+| --- | --- |
+| Home page: welcome, news box, recent projects, funding, contact | `content/home/` |
+| Information for applicants | `content/apply/index.md` |
+| Program description and list of themes | `content/overview/index.md` |
+| One season: theme, dates, projects, cohort activities | `content/summerYYYY/` |
+| Project pages with their images and PDFs | `content/projects/YYYY-topic/` |
+| Site leads, mentors, and participants | `content/people/` |
+| News posts and calls for applications | `content/news/` |
+| Publications | `content/publications/` |
+| Menu | `config/_default/menus.yaml` |
+| Site title, description, footer | `config/_default/config.yaml`, `params.yaml` |
 
-## Acknowledgements 
+A project appears on a season page when its `tags` contain `"Summer YYYY"`. The home page shows only the newest news post. Compress images before adding them. Do not commit `public/` or `resources/`.
 
-This site is supported by the US National Science foundation awards DMS-2051019 and DMS-1751636. Any opinions, findings, and conclusions or recommendations expressed on this website are those of the author(s) and do not necessarily reflect the views of the funding agency.
+### Listing mentors
+
+Edit the lists in `content/people/`: `leadership.md` (site leads), `currentmentors.md`, and `mentors.md` (previous mentors). Write one line per person with a link to their own website, or only the name if they have none. Do not add titles or bios, because they go out of date.
+
+```markdown
+- [First Last](https://example.edu/~flast/)
+- First Last
+```
+
+New mentors need no folder in `content/authors/`. The folders there keep old links working.
+
+### Season turnover checklist
+
+Close season Y (August to November):
+
+1. Collect from each team: page text, poster, slides, video, code link, and permission to list names.
+2. Replace the proposal text in `content/projects/Y-*/` with the results.
+3. Add `content/people/Y-participants.md`. Copy last year's file and lower `weight` so that the new list comes first.
+4. Add a recap post in `content/news/`.
+5. Set `tag` in `content/home/featured.md` to `"Summer Y"` once the project pages show results.
+6. Move Y under `past-years` in `menus.yaml` and raise the weights of the older years.
+7. Mark applications as closed in `content/apply/index.md`, `content/news/Y-CfA.md` (text and `summary`), and `content/summerY/dates.md`. Remove the old application links.
+
+Open season Y+1 (early December, only after funding is confirmed):
+
+1. Settle the theme, dates, application link (NSF ETAP), stipend and travel support, housing, mentors, projects, contact person, and award number.
+2. Copy `content/summerY/` to `content/summerY+1/` and update every file, including the tag in `projects.md`.
+3. Add the new year to `menus.yaml` as its own entry before Past Years.
+4. Update `content/apply/index.md`: year, link, deadlines, program dates, stipend, contact.
+5. Add the theme to `content/overview/index.md`, worded exactly as in `theme.md`.
+6. Update `content/people/currentmentors.md` (title and names) and move last year's mentors to `mentors.md`.
+7. Add `content/news/Y+1-CfA.md`.
+8. Check `content/home/contact.md` and `content/home/funding.md`.
+9. Search for leftovers with `grep -rn "Y" config content/home content/apply content/overview content/people`, using the old year for Y.
+10. Preview, commit, push, and publish. Commit before publishing so that GitHub always matches the live site.
+
+If the next season is not confirmed, say on the Apply page that it is subject to funding, and give no dates.
+
+### Publish
+
+Create a file `.publish.env` in the main folder with the values you received from the site leads:
+
+```bash
+PUBLISH_USER=...
+PUBLISH_HOST=...
+PUBLISH_DIR=...
+```
+
+Git ignores this file. This repository is public, so never commit server names, paths or account names.
+
+```bash
+git pull
+git status          # should show no uncommitted changes
+./publish.sh
+```
+
+The script builds the site into an empty `public/`, stops if the build fails, and lists every file it would change or delete on the server. Nothing is uploaded until you type `yes`. Read the lines that start with `*deleting`: the script removes everything on the server that is not part of the site, except `.htaccess` files.
+
+Check `PUBLISH_DIR` carefully, because other files in that directory would be deleted.
+
+## Theme
+
+The site uses the [Wowchemy](https://wowchemy.com) research group template. Hugo downloads it as a module (see `go.mod`).
+
+## Acknowledgements
+
+This site is supported by the US National Science Foundation awards DMS-1751636, DMS-2051019, and DMS-2349534. Any opinions, findings, and conclusions or recommendations expressed on this website are those of the author(s) and do not necessarily reflect the views of the funding agency.

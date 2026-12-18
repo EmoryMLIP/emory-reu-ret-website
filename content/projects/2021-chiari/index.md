@@ -37,12 +37,12 @@ We also looked into a machine learning approach. The goal here was to find a rel
 
 <img src="img/MachLearningDiagram.jpg" alt="MachLearningDiagram" width="500"/>
 
-Our project implemented a CNN called U-Net, you can find out more about this network and the code we used here: [U-Net: A PyTorch Implementation in 60 lines of Code](https://amaarora.github.io/2020/09/13/unet.html)
+Our project implemented a CNN called U-Net, you can find out more about this network and the code we used here: [U-Net: A PyTorch Implementation in 60 lines of Code](https://amaarora.github.io/posts/2020-09-13-unet.html)
 
 Overall, we found that the machine learning method produces better results, both in terms of segmentations of the brain stem and cerebellum, and in terms of how accurate the biomarkers calculated from those segmentations are.  Results were very close to the manually produced target results, and we have ideas for further work that could make them even closer!
 
 Additional information: to learn about atlas-based image registration and machine learning, check out these links!
-[What is Image Registration?](https://www.sicara.ai/blog/2019-07-16-image-registration-deep-learning) 
+What is Image Registration? 
 [What is Machine Learning?](https://youtu.be/QghjaS0WQQU)
 
 ## Time Management is Everything!

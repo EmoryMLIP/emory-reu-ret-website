@@ -38,7 +38,7 @@ For implementation of support vector machines (SVM) with graph kernels, we utili
 
 For implementation of graph convolutional networks (GCNs), we followed [BrainGB](https://github.com/HennyJie/BrainGB)'s code to create a data type that can be used with the Python package [PyG](https://pytorch-geometric.readthedocs.io/en/latest/).
 
-For implementation of kernel graph neural networks (i.e., KerGNN), we followed [KerGNN](https://www.aaai.org/AAAI22Papers/AAAI-6564.FengA.pdf)'s code and implemented threshold rounding to run experiments. The motivation for threshold rounding is the same as for implementing SVM.
+For implementation of kernel graph neural networks (i.e., KerGNN), we followed [KerGNN](https://doi.org/10.1609/aaai.v36i6.20615)'s code and implemented threshold rounding to run experiments. The motivation for threshold rounding is the same as for implementing SVM.
 
 # Methods
 
@@ -65,7 +65,7 @@ which is built on the Pytorch and Pytorch Geometric libraries. MPGNNs involve wh
 
 To leverage the higher order structural information given by graph kernels and local information given by GCNs, we implement GNNs that incorporate various graph kernels (WL, WLOA, etc.) and benchmark their performance on our dataset. The frameworks of particular interest to us are:
 * the graph convolution layer (GKC) proposed by [Cosmo et al.](https://arxiv.org/abs/2112.07436), visualized in Figure 3, and
-* the kernel graph neural network (KerGNN) proposed by [Feng et al.](https://www.aaai.org/AAAI22Papers/AAAI-6564.FengA.pdf), visualized in Figure 5.
+* the kernel graph neural network (KerGNN) proposed by [Feng et al.](https://doi.org/10.1609/aaai.v36i6.20615), visualized in Figure 5.
 
 <img src="img/GKNN.png" alt="Graph Kernel GNN" width="1000"/>
 <figcaption align = "center"><b>Fig.3 - GKNN Framework</b></figcaption>
@@ -120,4 +120,4 @@ For an introduction to graph neural networks (GNNs), see this [blog post](https:
 
 [Graph Kernel Neural Networks](https://arxiv.org/abs/2112.07436)
 
-[KerGNNs: Interpretable Graph Neural Networks with Graph Kernels](https://www.aaai.org/AAAI22Papers/AAAI-6564.FengA.pdf)
+[KerGNNs: Interpretable Graph Neural Networks with Graph Kernels](https://doi.org/10.1609/aaai.v36i6.20615)

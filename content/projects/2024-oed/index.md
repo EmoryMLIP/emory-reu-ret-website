@@ -3,12 +3,12 @@ title: 'Optimal Experiment Design and Image Reconstruction using Generative Meth
 date: 2024-07-01
 featured: true
 weight : 20
-summary: ''
+summary: 'Reconstructing images from noisy and indirect observations is an ill-posed inverse problem critical for many medical and imaging applications. We wish to improve the measurement process by finding the best sub-sampled indirect measurements to take, and reconstruct a quality image from them.'
 tags: ["Summer 2024"]
 # authors: [nyang]
 ---
 
-This blog post was written by Spiros Manolas, Anish Mitagar, and Nela Riddle  and published with minor edits. The team was advised by [Dr. Nicole Yang](../author/nicole-yang).In addition to this post, the team has also given a [midterm presentation](), filmed a [poster blitz video](), created a [poster]() and written a [manuscript](). 
+This blog post was written by Spiros Manolas, Anish Mitagar, and Nela Riddle  and published with minor edits. The team was advised by [Dr. Nicole Yang](https://nicoletyang.github.io/).
 
 
 

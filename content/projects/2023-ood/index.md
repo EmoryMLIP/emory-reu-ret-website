@@ -10,7 +10,7 @@ authors: [nyang]
 <!-- https://docs.google.com/document/d/1u7_vNpwToqwOdBlpbuRNXYDAMrgsaymMO8iSxA8UqNw/edit -->
 
 
-This blog post was written by Gianluca Barone, Aashirit Cunchala, and Rudy Nunez and published with minor edits. The team was advised by  [Nicole Yang](https://nicoletyang.github.io/). In addition to this post, the team gave a midterm presentation, made a poster blitz video, wrote a paper, and won the best poster award for their [poster](content/2023-OOD-Poster.pdf).
+This blog post was written by Gianluca Barone, Aashirit Cunchala, and Rudy Nunez and published with minor edits. The team was advised by  [Nicole Yang](https://nicoletyang.github.io/). In addition to this post, the team gave a midterm presentation, made a poster blitz video, wrote a [paper](../../publications/barone-et-al-2024/), and won the best poster award for their [poster](content/2023-OOD-Poster.pdf).
 
 ## Introduction
 

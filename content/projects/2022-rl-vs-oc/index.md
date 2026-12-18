@@ -12,7 +12,7 @@ authors: [lruthot]
 
 ## Introduction
 
-This blog post was written by [Jacob Mantooth](https://www.linkedin.com/in/jacob-mantooth-7b262321b/),[Dewan Chowdhury](https://dewanchowdhury.github.io/), [Arjun Sethi-Olowin](https://www.linkedin.com/in/arjunso/) and published with minor edits.The team was advised by Dr.Lars Ruthotto.In addition to this post, the team has also given a [midterm presentation](content/2022_REU_RLvsOC_MidtermPresentation.pdf), filmed a [poster blitz video](https://www.youtube.com/watch?v=i9g6mRNJEHA&feature=youtu.be), created a [poster](content/2022_REU_RLvsOC_Poster.pdf), published [code](https://github.com/EmoryMLIP/MountainCar-RLvsOC), and written a [paper](). 
+This blog post was written by [Jacob Mantooth](https://www.linkedin.com/in/jacob-mantooth-7b262321b/),Dewan Chowdhury, [Arjun Sethi-Olowin](https://www.linkedin.com/in/arjunso/) and published with minor edits.The team was advised by Dr.Lars Ruthotto.In addition to this post, the team has also given a [midterm presentation](content/2022_REU_RLvsOC_MidtermPresentation.pdf), filmed a [poster blitz video](https://www.youtube.com/watch?v=i9g6mRNJEHA&feature=youtu.be), created a [poster](content/2022_REU_RLvsOC_Poster.pdf), published code, and written a [paper](). 
 
 
 
@@ -74,7 +74,7 @@ $(u_h)_6 = (u_h)_5 - \alpha( \nabla J((u_h)_5))$
 
 $\vdots$
 
-$(u_h)_* = (u_h)_19 - \alpha( \nabla J((u_h)_19))$
+$(u_h)_* = (u_h)\_{19} - \alpha( \nabla J((u_h)\_{19}))$
   
 </div>
 
@@ -153,7 +153,7 @@ We wrapped up any unfinished work including our paper, OC method and this websit
 ## More About Our Team
 
 -   **[Jacob Mantooth](https://www.linkedin.com/in/jacob-mantooth-7b262321b/)** 
--   **[Dewan Chowdhury](https://dewanchowdhury.github.io/)**
+-   **Dewan Chowdhury**
 -   **[Arjun Sethi-Olowin](https://www.linkedin.com/in/arjunso/)**
 
 ## Reference

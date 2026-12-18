@@ -10,7 +10,7 @@ authors: [bettinger]
 <!-- https://docs.google.com/document/d/15wNWsSkCo8XK4YvwSOmb3OCASHk8JbV1BKHrsnoi93M/edit -->
 
 
-This blog post was written by Antonio Gamboa, Lucretia Gant, Timothy Gant, Andrea Glover, and Julianna Long and published with minor edits. The team was advised by [Bree Ettinger](../author/bree-ettinger).In addition to this post, the team has also given a [midterm presentation](content/2023-Ozone-Slides), filmed a [poster blitz video](https://youtu.be/Cd_eRpne4Ns), created a [poster](content/2023_Ozone-Poster.pdf) and written a [manuscript](content/2023-Ozone-Manuscript.pdf). 
+This blog post was written by Antonio Gamboa, Lucretia Gant, Timothy Gant, Andrea Glover, and Julianna Long and published with minor edits. The team was advised by [Bree Ettinger](https://www.math.emory.edu/~betting/). In addition to this post, the team has also given a [midterm presentation](content/2023-Ozone-Slides.pdf), filmed a [poster blitz video](https://youtu.be/Cd_eRpne4Ns), created a [poster](content/2023-Ozone-Poster.pdf) and written a [manuscript](content/2023-Ozone-Manuscript.pdf). 
 
 ## Motivation
 
