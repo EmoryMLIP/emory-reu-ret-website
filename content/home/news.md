@@ -6,7 +6,7 @@ weight: 18
 title: News
 
 content:
-  count: 2
+  count: 1
   filters:
     author: ""
     category: ""

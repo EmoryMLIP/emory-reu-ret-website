@@ -13,7 +13,9 @@ This blog post was written by Tony Maccagnano, Sarah Skaggs, Madeline Straus, an
 ## Motivation and Background
 Image classification is the process by which computer models learn to identify distinguishing features in images in order to recognize and categorize them effectively. As a result, it has many diverse applications in bioinformatics, 3D reconstruction, information extraction, and signal and image processing. In particular, the medical field has seen significant benefits from image classification, which has enabled earlier and more accurate diagnoses by detecting patterns that often elude the human eye and by helping to reduce the rate of misdiagnosis.
 
-Two main problems within image classification are feature extraction and image labeling. For example, the widely studied MNIST dataset contains handwritten digits 0-9. This dataset serves as a benchmark for training and evaluating classification models before applying them to real-world applications. A well-trained model should be able to efficiently and accurately classify each image as the correct digit before progressing to more complex and diverse classification problems.
+Two main problems within image classification are feature extraction and image labeling. For example, the image below represents photos of the widely studied MNIST dataset which contains handwritten digits 0-9. This dataset serves as a benchmark for training and evaluating classification models before applying them to real-world applications. A well-trained model should be able to efficiently and accurately classify each image as the correct digit before progressing to more complex and diverse classification problems.
+
+{{< figure src="MNIST.png" caption="Sample images from the MNIST dataset of handwritten digits." >}}
 
 Questions that we considered were:
 - How exactly do computer models learn to identify the contents of an image?
@@ -27,7 +29,9 @@ A common and effective approach in image classification is to represent it as a 
 ## Random Feature Models
 Random feature models transform image data into a higher-dimensional space using randomly generated features, enabling the use of linear methods for classification or regression. A common challenge with this approach is the double descent phenomenon, where test error dips, then spikes, and then falls again as the number of features increases. The spike often appears when the number of features is close to the number of training images, because the system is at the interpolation threshold and becomes ill-conditioned.
 
-When solving the problem directly without regularization, the double descent phenomenon occurs: the test error spikes dramatically at $2^{10}$ features, which is also the number of images in this example.
+The figure below illustrates the double descent phenomenon when solving the problem directly without regularization. The test error spikes dramatically at $2^{10}$ features, which is also the number of images in this example.
+
+{{< figure src="double_descent.jpg" caption="Double descent phenomenon in unregularized random feature models." >}}
 
 Instead, we can regularize the problem to stabilize the solution and mitigate the effects of the double descent phenomenon.
 
@@ -52,9 +56,23 @@ Through these improvements, this unique approach is advantageous for both mixed 
 ## Results and Conclusions
 For our experiments, we tested various methods for the training of random feature models with the MNIST dataset. We specifically compared the hybrid LSLU method to hybrid LSQR and other standard regularized and unregularized methods.
 
-We compared test errors against the number of features for different methods on the MNIST dataset, which consists of $70,000$ images ($60,000$ training images, $10,000$ test images) of digits $0, 1, \dots, 9$, where each image is composed of $28 \times 28$ pixels. For this data we can take $n_i = 28*28 = 784$ input features (a gray-scale level for each pixel), and $n_o = 10$ for the number of unique labels (digits). For the following results, we only utilize $2^{10}$ training images. The unregularized method clearly exhibits double descent, while the two simple regularization methods, weight decay and gradient flow have a clear, smooth convergence. However, weight decay and gradient flow require computation of the SVD. Hybrid LSLU and hybrid LSQR converge in a similar manner without requiring SVD.
+We compared test errors against the number of features for different methods on the MNIST dataset, which consists of $70,000$ images ($60,000$ training images, $10,000$ test images) of digits $0, 1, \dots, 9$, where each image is composed of $28 \times 28$ pixels. For this data we can take $n\_i = 28 \times 28 = 784$ input features (a gray-scale level for each pixel), and $n\_o = 10$ for the number of unique labels (digits). For the following results, we only utilize $2^{10}$ training images. The unregularized method clearly exhibits double descent, while the two simple regularization methods, weight decay and gradient flow have a clear, smooth convergence. However, weight decay and gradient flow require computation of the SVD. Hybrid LSLU and hybrid LSQR converge in a similar manner without requiring SVD.
 
-We also plotted test error against number of features for hybrid LSQR and hybrid LSLU on the MNIST data set for different numbers of iterations. We see here that while the accuracy with hybrid LSQR improves with increased iterations, the accuracy of hybrid LSLU is fairly stagnant across most values of features. We do observe that if too many iterations are utilized for hybrid LSLU, then the double descent phenomenon occurs.
+{{< figure src="MNIST_error_features_all_methods.jpg" caption="Comparison of test error vs. number of features for different methods." >}}
+
+In the following figures, we plot test error against number of features for hybrid LSQR and hybrid LSLU on the MNIST data set for different numbers of iterations. We see here that while the accuracy with hybrid LSQR improves with increased iterations, the accuracy of hybrid LSLU is fairly stagnant across most values of features. We do observe that if too many iterations are utilized for hybrid LSLU, then the double descent phenomenon occurs.
+
+{{< figure src="MNIST_error_LSQR.jpg" caption="Test error for hybrid LSQR across different iterations." >}}
+
+{{< figure src="MNIST_error_LSLU.jpg" caption="Test error for hybrid LSLU across different iterations." >}}
+
+The following graphs show that hybrid LSLU converges much faster compared to hybrid LSQR in terms of number of iterations.
+
+{{< figure src="MNIST_error_iterations_256.jpg" caption="Error vs. iterations for 256 features." >}}
+
+{{< figure src="MNIST_error_iterations_1024.jpg" caption="Error vs. iterations for 1024 features." >}}
+
+{{< figure src="MNIST_error_iterations_4096.jpg" caption="Error vs. iterations for 4096 features." >}}
 
 Our experiments show that hybrid LSLU converges much faster compared to hybrid LSQR in terms of number of iterations. Thus, not only is hybrid LSLU cheaper (in terms of computational cost) per iteration than hybrid LSQR, but it also requires less iterations to achieve comparable accuracy. We plan to investigate how to optimally stop hybrid LSLU in order to ensure the avoidance of the double descent phenomenon. In our future research we also hope to apply the randomized sketch-and-solve version of hybrid LSLU, which has the potential to address some of the issues we currently see.
 
