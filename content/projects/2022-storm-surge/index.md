@@ -10,7 +10,7 @@ authors: [tmayo]
 ---
 
 
-This post was written by [Emily Corcoran](https://www.linkedin.com/in/emily-corcoran-816278186), Hannah Park-Kaufmann, and [Logan Knudsen](https://www.loganknudsen.com/). The project was advised by Dr. Talea Mayo.  Our team has also created a [midterm presentation](img/data_assimilation_for_glacier_modeling.pdf), [blitz video](https://www.youtube.com/watch?v=bGeOZ9G6IOc), [poster](img/REU_Poster.pdf), [paper](https://arxiv.org/pdf/2210.02647.pdf), and has [published their code](https://github.com/hakuupi/StormSurge).
+This post was written by [Emily Corcoran](https://www.linkedin.com/in/emily-corcoran-816278186), Hannah Park-Kaufmann, and Logan Knudsen. The project was advised by Dr. Talea Mayo.  Our team has also created a [midterm presentation](img/data_assimilation_for_glacier_modeling.pdf), [blitz video](https://www.youtube.com/watch?v=bGeOZ9G6IOc), [poster](img/REU_Poster.pdf), [paper](https://arxiv.org/pdf/2210.02647.pdf), and has [published their code](https://github.com/hakuupi/StormSurge).
 
 
 ## Glaciers
@@ -26,7 +26,7 @@ Image by W. Bulach, used under <a href="https://creativecommons.org/licenses/by-
 
 
 ## Modeling Glaciers
-Our group is collaborating with [Dr. Robel](https://iceclimate.eas.gatech.edu/group/), a glaciologist, climate scientist, and applied mathematician from Georgia Tech, and working with the glacier model described in his [2018 paper](https://doi.org/10.1029/2018JF004709). This ice sheet model aims to describe the changes in ice mass of marine-terminating glaciers, which may be impacted over time by climate change. 
+Our group is collaborating with [Dr. Robel](https://iccl.eas.gatech.edu/group/), a glaciologist, climate scientist, and applied mathematician from Georgia Tech, and working with the glacier model described in his [2018 paper](https://doi.org/10.1029/2018JF004709). This ice sheet model aims to describe the changes in ice mass of marine-terminating glaciers, which may be impacted over time by climate change. 
 <p align="center"> <img width="500" height="300" src="img/glacierdiagram%20(1).png"></p>
 <p align="center">
 Image used with permission from <a href="https://doi.org/10.1029/2018JF004709">Dr. Alexander Robel</a>
@@ -170,7 +170,7 @@ Using data assimilation can help to inform the glacier modelers and glaciologist
 [Emily Corcoran](https://www.linkedin.com/in/emily-corcoran-816278186) is a junior at New Jersey Institute of Technology, majoring in Mathematical Sciences with a concentration in Applied Statistics and Data Analysis. Before this REU, she has worked as a research assistant in her school's Visual Perception Lab. She is a student in the Albert Dorman Honors College and is an active member of NJIT's school yearbook and Knit 'n Crochet club. When she is not in class, she can be found reading, listening to music, or attending a local play.
  
 ### Logan Knudsen 
-[Logan Knudsen](https://www.loganknudsen.com/) is a senior at Texas A&amp;M University majoring in Mathematics with minors in Oceanography and Meteorology. Before this REU, he has worked doing research on Data Analysis using Benford's Law and as a Teaching Assistant. Logan is currently the President of Texas A&amp;M's Math Club and a member of student radio, KANM. When not in class, he can be found reading, playing the guitar or playing video games with his friends.
+Logan Knudsen is a senior at Texas A&amp;M University majoring in Mathematics with minors in Oceanography and Meteorology. Before this REU, he has worked doing research on Data Analysis using Benford's Law and as a Teaching Assistant. Logan is currently the President of Texas A&amp;M's Math Club and a member of student radio, KANM. When not in class, he can be found reading, playing the guitar or playing video games with his friends.
  
 ### Hannah Park-Kaufmann
 Hannah Park-Kaufmann is a junior at Bard College and Conservatory, majoring in Mathematics and Piano Performance. Before this REU, she conducted research on Numerical Semigroups and Polyhedra, and on Identifying Universal Traits in Healthy Pianistic Posture using Depth Data. She tutors math in the Bard Prison Initiative (BPI). When not doing math, she can be found playing piano, reading scores, reading literature and/or eating.

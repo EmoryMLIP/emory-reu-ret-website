@@ -8,7 +8,7 @@ tags: ["Summer 2023"]
 ---
 <!-- https://docs.google.com/document/d/1DbfqmpkV7B7h78s44ZPp59s8fOqnl93ATvakM_nx7o8/edit -->
 
-This blog post was written by Riley Chen, Mason Lu, Matilda Slosser, and Aneesh Srinivas and published with minor edits. The team was advised by [Julianne Chung](http://www.math.emory.edu/~jmchung/), [Matthias Chung](http://www.math.emory.edu/~mchun45/), [Elizabeth Newman](../author/elizabeth-newman/). In addition to this post, the team has also created a [poster](content/2023-NO2-Poster.pdf). 
+This blog post was written by Riley Chen, Mason Lu, Matilda Slosser, and Aneesh Srinivas and published with minor edits. The team was advised by [Julianne Chung](https://www.math.emory.edu/~jmchung/), [Matthias Chung](https://matthiaschung.github.io/emory-webpage/), [Elizabeth Newman](https://elizabethnewman.owlstown.net/). In addition to this post, the team has also created a [poster](content/2023-NO2-Poster.pdf). 
 
 ## Introduction 
 Nitrogen Dioxide ($NO_2$) is a common gaseous pollutant. It is a by-product of combustion, making its local concentration levels directly tied to gas vehicle emissions and fossil fuel-sourced energy production. In the United States, cars are the largest source of $NO_2$, which links high concentrations to urban environments. 

@@ -1,25 +1,15 @@
 ---
-# An instance of the People widget.
-# Documentation: https://wowchemy.com/docs/page-builder/
-widget: people
-
-# This file represents a page section.
-headless: true
+title: 2027 Mentors
 
 # Order that this section appears on the page.
 weight: 60
 
-title: 2025 Mentors
-subtitle:
-
-content:
-  # Choose which groups/teams of users to display.
-  #   Edit `user_groups` in each user's profile to add them to one or more of these groups.
-  user_groups:
-  - CurrentMentors
-  
-design:
-  show_interests: false
-  show_role: true
-  show_social: false
+# This file represents a page section.
+headless: true
 ---
+
+The 2027 program is subject to funding.
+
+- [Levon Nurbekyan](https://sites.google.com/view/lnurbek/home)
+- [Montie Avery](https://sites.google.com/view/montiesavery/)
+- [Aleksandr Polianskii](http://polyanskii.com/)

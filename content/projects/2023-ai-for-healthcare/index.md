@@ -9,7 +9,7 @@ tags: ["Summer 2023"]
 <!-- https://docs.google.com/document/d/1nmHuz-sI2og6l4DuuRhmWrhOHthWfbb38AnimgdriEo/edit#heading=h.31zpzrlki3gd
  -->
 
-This blog post was written by Keira Behal, Jiayi Chen, Caleb Fikes, and Sophia Xiao and published with minor edits. Our work was guided by [Dr. Yuanzhe Xi](../author/yuanzhe-xi/).In addition to this post, the team has also given a [midterm presentation](content/2023_REU_Fair_Health_Presentation.pdf), created a [poster blitz video](https://youtu.be/eyijGEz9CZg), created a [poster](content/2023_REU_Fair_Health_Poster.pdf), created some code and wrote a [paper](https://arxiv.org/abs/2310.18430).
+This blog post was written by Keira Behal, Jiayi Chen, Caleb Fikes, and Sophia Xiao and published with minor edits. Our work was guided by [Dr. Yuanzhe Xi](https://www.math.emory.edu/~yxi26/). In addition to this post, the team has also given a [midterm presentation](content/2023_REU_Fair_Health_Presentation.pdf), created a [poster blitz video](https://youtu.be/eyijGEz9CZg), created a [poster](content/2023_REU_Fair_Health_Poster.pdf), created some code and wrote a [paper](https://arxiv.org/abs/2310.18430).
 
 ## Background
 

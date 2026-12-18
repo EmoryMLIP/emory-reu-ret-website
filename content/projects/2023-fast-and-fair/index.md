@@ -9,7 +9,7 @@ authors: [enewman]
 ---
 <!-- https://docs.google.com/document/d/1aIJEDrfuTmHEsgWYf9xfC-uX9ub8IPgOiKTmKlBMgck/edit#heading=h.dou3952sp91t -->
 
-This blog post was written by Allen Minch, Hung Anh Vu, and Annie Warren and published after some minor edits. The team was advised by  [Dr. Elizabeth Newman](../author/elizabeth-newman/). More information about this project can be found in our paper, [poster blitz video](https://youtu.be/7J0WmeorOF8), and [poster](content/2023-Fast-And-Fair-Poster.pdf).
+This blog post was written by Allen Minch, Hung Anh Vu, and Annie Warren and published after some minor edits. The team was advised by  [Dr. Elizabeth Newman](https://elizabethnewman.owlstown.net/). More information about this project can be found in our [paper](../../publications/minch-et-al-2024/), [poster blitz video](https://youtu.be/7J0WmeorOF8), and [poster](content/2023-Fast-And-Fair-Poster.pdf).
 
 ## (Un)Fairness in Machine Learning
 
