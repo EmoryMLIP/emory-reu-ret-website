@@ -10,6 +10,8 @@ headless: true
 
 The 2027 program is subject to funding.
 
-- [Levon Nurbekyan](https://sites.google.com/view/lnurbek/home)
-- [Montie Avery](https://sites.google.com/view/montiesavery/)
-- [Aleksandr Polianskii](http://polyanskii.com/)
+{{< people >}}
+{{< person name="Levon Nurbekyan" url="https://sites.google.com/view/lnurbek/home" >}}
+{{< person name="Montie Avery" url="https://sites.google.com/view/montiesavery/" >}}
+{{< person name="Aleksandr Polianskii" url="http://polyanskii.com/" >}}
+{{< /people >}}

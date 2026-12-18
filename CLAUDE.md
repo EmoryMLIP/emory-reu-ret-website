@@ -43,10 +43,10 @@ This repository is public. Keep server names, paths, account names and internal 
 The site follows Hugo's standard structure with three primary areas for regular updates:
 
 **1. People (`content/people/`)**
-- `leadership.md` (site leads), `currentmentors.md`, `mentors.md` (previous mentors): plain lists, one line per person
+- `leadership.md` (site leads), `currentmentors.md`, `mentors.md` (previous mentors): one `person` shortcode per person (`layouts/shortcodes/`)
 - `YYYY-participants.md`: student lists
 - `weight` sets the order of the sections
-- `content/authors/` holds short stub pages that keep old `/author/...` links working. Do not add new ones or extend them with bios.
+- `content/authors/` holds short stub pages that keep old `/author/...` links working and hold the photos. Do not extend them with bios.
 
 **2. Projects (`content/projects/`)**
 - Named by year and topic (e.g., `2022-ozone`, `2023-fast-and-fair`)
@@ -106,7 +106,7 @@ These are gitignored and should never be committed.
 
 ### Listing a Mentor
 
-Add one line to the right file in `content/people/`: `- [Name](https://their-website)`, or `- Name` if they have no website. No titles, bios or photos. When a season ends, move its mentors to `mentors.md`.
+Add one `person` shortcode to the right file in `content/people/` (see "Listing mentors" in `README.md`). `url` and `photo` are optional. No titles or bios. When a season ends, move its mentors to `mentors.md`.
 
 ### Adding a New Project
 

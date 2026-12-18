@@ -8,26 +8,28 @@ weight: 68
 headless: true
 ---
 
-- [Andrea Arnold](https://sites.google.com/site/anarnoldmath)
-- Mike Caiola
-- [Julianne Chung](https://www.math.emory.edu/~jmchung/)
-- [Matthias Chung](https://matthiaschung.github.io/emory-webpage/)
-- [John Darges](https://jedarges.github.io/)
-- Chelsea Drum
-- [Bree Ettinger](https://www.math.emory.edu/~betting/)
-- [Mikhail Lepilov](https://mikhail.lepilov.website/)
-- Jimena Martin-Tempestti
-- [Talea Mayo](https://www.taleamayo.com/)
-- [James Nagy](https://www.math.emory.edu/~nagy/)
-- [Elizabeth Newman](https://elizabethnewman.owlstown.net/)
-- [Levon Nurbekyan](https://sites.google.com/view/lnurbek/home)
-- [Lucas Onisk](https://sites.google.com/view/lucas-onisk/home)
-- [Lars Ruthotto](https://www.math.emory.edu/~lruthot/)
-- [Deependra Singh](https://deependra230.github.io/)
-- [Marco Tezzele](https://mtezzele.github.io/)
-- [Alessandro Veneziani](http://www.math.emory.edu/~ale/)
-- [Deepanshu Verma](https://dpnshvrm.github.io/)
-- [Samy Wu Fung](https://swufung.github.io/)
-- [Yuanzhe Xi](https://www.math.emory.edu/~yxi26/)
-- [Carl Yang](https://www.cs.emory.edu/~jyang71/)
-- [Nicole Yang](https://nicoletyang.github.io/)
+{{< people >}}
+{{< person name="Andrea Arnold" url="https://sites.google.com/site/anarnoldmath" >}}
+{{< person name="Mike Caiola" photo="mcaiola" >}}
+{{< person name="Julianne Chung" url="https://www.math.emory.edu/~jmchung/" photo="jchung" >}}
+{{< person name="Matthias Chung" url="https://matthiaschung.github.io/emory-webpage/" photo="mchung" >}}
+{{< person name="John Darges" url="https://jedarges.github.io/" >}}
+{{< person name="Chelsea Drum" >}}
+{{< person name="Bree Ettinger" url="https://www.math.emory.edu/~betting/" photo="bettinger" >}}
+{{< person name="Mikhail Lepilov" url="https://mikhail.lepilov.website/" photo="mlepilov" >}}
+{{< person name="Jimena Martin-Tempestti" >}}
+{{< person name="Talea Mayo" url="https://www.taleamayo.com/" photo="tmayo" >}}
+{{< person name="James Nagy" url="https://www.math.emory.edu/~nagy/" photo="jnagy" >}}
+{{< person name="Elizabeth Newman" url="https://elizabethnewman.owlstown.net/" photo="enewman" >}}
+{{< person name="Levon Nurbekyan" url="https://sites.google.com/view/lnurbek/home" >}}
+{{< person name="Lucas Onisk" url="https://sites.google.com/view/lucas-onisk/home" photo="lonisk" >}}
+{{< person name="Lars Ruthotto" url="https://www.math.emory.edu/~lruthot/" photo="lruthot" >}}
+{{< person name="Deependra Singh" url="https://deependra230.github.io/" >}}
+{{< person name="Marco Tezzele" url="https://mtezzele.github.io/" >}}
+{{< person name="Alessandro Veneziani" url="http://www.math.emory.edu/~ale/" photo="aveneziani" >}}
+{{< person name="Deepanshu Verma" url="https://dpnshvrm.github.io/" photo="dverma" >}}
+{{< person name="Samy Wu Fung" url="https://swufung.github.io/" photo="swufung" >}}
+{{< person name="Yuanzhe Xi" url="https://www.math.emory.edu/~yxi26/" photo="yxi" >}}
+{{< person name="Carl Yang" url="https://www.cs.emory.edu/~jyang71/" photo="cyang" >}}
+{{< person name="Nicole Yang" url="https://nicoletyang.github.io/" photo="nyang" >}}
+{{< /people >}}
