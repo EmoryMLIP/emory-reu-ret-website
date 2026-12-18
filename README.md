@@ -53,14 +53,16 @@ A project appears on a season page when its `tags` contain `"Summer YYYY"`. The 
 
 ### Listing mentors
 
-Edit the lists in `content/people/`: `leadership.md` (site leads), `currentmentors.md`, and `mentors.md` (previous mentors). Write one line per person with a link to their own website, or only the name if they have none. Do not add titles or bios, because they go out of date.
+Edit the lists in `content/people/`: `leadership.md` (site leads), `currentmentors.md`, and `mentors.md` (previous mentors). Write one line per person between `{{< people >}}` and `{{< /people >}}`. Do not add titles or bios, because they go out of date.
 
 ```markdown
-- [First Last](https://example.edu/~flast/)
-- First Last
+{{< person name="First Last" url="https://example.edu/~flast/" photo="flast" >}}
+{{< person name="First Last" >}}
 ```
 
-New mentors need no folder in `content/authors/`. The folders there keep old links working.
+`url` is the person's own website. `photo` is the name of a folder in `content/authors/` that holds an image called `avatar.jpg` or `avatar.png`. Both are optional. Without a photo, the page shows a generic icon. Ask people before you publish their photo.
+
+To add a photo, create `content/authors/flast/` with the image and an `_index.md` copied from another folder there.
 
 ### Season turnover checklist
 

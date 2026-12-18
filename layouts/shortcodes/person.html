@@ -1,0 +1,29 @@
+{{/*
+  One person in a `people` grid.
+  name:  shown below the photo
+  url:   their own website (optional)
+  photo: folder in content/authors/ that holds an avatar image (optional);
+         without it, a generic Font Awesome icon is shown
+*/}}
+{{- $name := .Get "name" -}}
+{{- $url := .Get "url" -}}
+{{- $image := "" -}}
+{{- with .Get "photo" -}}
+  {{- $folder := . -}}
+  {{- with site.GetPage (printf "/authors/%s" $folder) -}}
+    {{- $image = (.Resources.ByType "image").GetMatch "*avatar*" -}}
+  {{- end -}}
+  {{- if not $image -}}
+    {{- errorf "person %q: no avatar image in content/authors/%s" $name $folder -}}
+  {{- end -}}
+{{- end -}}
+<div class="col-6 col-sm-auto people-person">
+  {{ with $url }}<a href="{{ . }}" target="_blank" rel="noopener">{{ end }}
+  {{- with $image }}{{ $photo := .Fill "270x270 Center" }}
+  <img class="avatar avatar-circle" src="{{ $photo.RelPermalink }}" width="270" height="270" loading="lazy" alt="">
+  {{- else }}
+  <span class="avatar avatar-circle" style="aspect-ratio:1;display:flex;align-items:center;justify-content:center;margin-left:auto;margin-right:auto;background:#e9ecef;color:#6c757d;font-size:4rem" aria-hidden="true"><i class="fas fa-user"></i></span>
+  {{- end }}
+  <div class="portrait-title"><h2>{{ $name }}</h2></div>
+  {{- if $url }}</a>{{ end }}
+</div>

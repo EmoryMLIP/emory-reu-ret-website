@@ -8,5 +8,7 @@ weight: 50
 headless: true
 ---
 
-- [Levon Nurbekyan](https://sites.google.com/view/lnurbek/home)
-- [Matthias Chung](https://matthiaschung.github.io/emory-webpage/)
+{{< people >}}
+{{< person name="Levon Nurbekyan" url="https://sites.google.com/view/lnurbek/home" >}}
+{{< person name="Matthias Chung" url="https://matthiaschung.github.io/emory-webpage/" photo="mchung" >}}
+{{< /people >}}
