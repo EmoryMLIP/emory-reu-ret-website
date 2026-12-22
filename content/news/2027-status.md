@@ -1,13 +1,13 @@
 ---
 title: Summer 2027 Program
 date: 2026-12-18
-summary: "Applications for summer 2026 are closed. Information about summer 2027 will be posted on the Apply page. The program is subject to funding."
+summary: "Our proposed summer 2027 theme is AI-Driven Mathematical Research. Emory’s NSF renewal proposal is pending. See the Apply page for eligibility requirements and proposed support."
 draft: false
 page_type: news
 ---
 
-Applications for summer 2026 are closed. The [Summer 2026 page](../../summer2026/) describes last summer's theme and projects.
+Our proposed theme for summer 2027 is *AI-Driven Mathematical Research*. We plan to host four teams of undergraduate students at Emory for eight weeks. **The program is contingent upon NSF funding.**
 
-Information about summer 2027 will be posted on the [Apply page](../../apply/). The program is subject to funding.
+See the [information for applicants](../../apply/) for details about the proposed program. To learn more about last summer’s projects, read the [highlights from 2026](../2026-summary/).
 
 For questions about the program, please contact Dr. Levon Nurbekyan at [levon.nurbekyan@emory.edu](mailto:levon.nurbekyan@emory.edu).

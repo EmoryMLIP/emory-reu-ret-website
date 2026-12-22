@@ -5,7 +5,7 @@ title: 2024 Participants
 subtitle: Summer 2024
 
 # Order that this section appears on the page.
-weight: 70
+weight: 75
 
 # This file represents a page section.
 headless: true

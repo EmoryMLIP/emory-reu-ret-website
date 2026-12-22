@@ -34,6 +34,8 @@ hugo server
 
 Open the address it prints. The page reloads when you save a file. Posts dated in the future stay hidden unless you add `--buildFuture`.
 
+To preview an upcoming season, including draft projects and the draft call for applications, run `hugo server --buildDrafts --buildFuture`. A season can define its menu entry in `content/summerYYYY/index.md` so that the link appears only when Hugo builds that page.
+
 ### Where things are
 
 | Content | Location |
@@ -73,21 +75,21 @@ Close season Y (August to November):
 3. Add `content/people/Y-participants.md`. Copy last year's file and lower `weight` so that the new list comes first.
 4. Add a recap post in `content/news/`.
 5. Set `tag` in `content/home/featured.md` to `"Summer Y"` once the project pages show results.
-6. Move Y under `past-years` in `menus.yaml` and raise the weights of the older years.
+6. Move Y under `past-years` in `menus.yaml` and raise the weights of the older years. Remove the season page's own menu entry if it has one.
 7. Mark applications as closed in `content/apply/index.md`, `content/news/Y-CfA.md` (text and `summary`), and `content/summerY/dates.md`. Remove the old application links.
 
 Open season Y+1 (early December, only after funding is confirmed):
 
 1. Settle the theme, dates, application link (NSF ETAP), stipend and travel support, housing, mentors, projects, contact person, and award number.
 2. Copy `content/summerY/` to `content/summerY+1/` and update every file, including the tag in `projects.md`.
-3. Add the new year to `menus.yaml` as its own entry before Past Years.
+3. Check that the new year appears before Past Years. If the season page defines its own menu entry, avoid adding a second one in `menus.yaml`.
 4. Update `content/apply/index.md`: year, link, deadlines, program dates, stipend, contact.
 5. Add the theme to `content/overview/index.md`, worded exactly as in `theme.md`.
 6. Update `content/people/currentmentors.md` (title and names) and move last year's mentors to `mentors.md`.
 7. Add `content/news/Y+1-CfA.md`.
 8. Check `content/home/contact.md` and `content/home/funding.md`.
 9. Search for leftovers with `grep -rn "Y" config content/home content/apply content/overview content/people`, using the old year for Y.
-10. Preview, commit, push, and publish. Commit before publishing so that GitHub always matches the live site.
+10. Set `draft: false` on the season page, projects, and call when ready. Preview without `--buildDrafts`, commit, push, and publish. Commit before publishing so that GitHub always matches the live site.
 
 If the next season is not confirmed, say on the Apply page that it is subject to funding, and give no dates.
 

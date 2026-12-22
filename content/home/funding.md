@@ -16,5 +16,6 @@ advanced:
   css_class:
 ---
 
-This site is supported by the US National Science Foundation awards DMS-1751636, DMS-2051019, and DMS-2349534. 
+The US National Science Foundation has supported our site through awards DMS-1751636, DMS-2051019, and DMS-2349534. The proposed summer 2027 program is subject to funding.
+
 Any opinions, findings, conclusions, or recommendations expressed on this website are those of the author(s) and do not necessarily reflect the views of the funding agency.

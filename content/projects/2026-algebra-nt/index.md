@@ -1,31 +1,28 @@
 ---
-title: "AI-Assisted Exploration in Algebra and Number Theory"
-date: 2026-01-16
-featured: false
+title: "Simultaneous Embeddings of Quadratic Fields into Quaternion Division Algebras"
+date: 2026-08-07
+featured: true
 weight: 20
-summary: "This project explores how LLM-based agents can be systematically integrated into research in algebra and number theory, combining computational exploration, informal reasoning, and formal verification into a unified pipeline."
+summary: "The students determined when several quadratic fields can be embedded in a single quaternion division algebra and developed a method for constructing one."
 tags: ["Summer 2026"]
-# authors: []
 ---
 
-**Mentor:** Dr. Deependra Singh
+Taylor Murrell and Casey Simon were mentored by Deependra Singh.
 
-## Overview
+## Embedding quadratic fields in a common algebra
 
-Inspired by the recent work *Mathematical exploration and discovery at scale* by Georgiev, Gomez-Serrano, Tao, Wagner, and Google DeepMind, this project explores how LLM-based agents can be systematically integrated into research in algebra and number theory. The central idea is to combine three complementary modes of mathematical work into a single pipeline:
+Adjoining the square root of a nonsquare integer to the rational numbers gives a quadratic field. The students studied when several such fields can be embedded in a single quaternion division algebra over the rationals. Each embedding must preserve addition and multiplication.
 
-1. **Computational exploration:** Using evolutionary and code-based agents (in the spirit of AlphaEvolve) to perform large-scale numerical and symbolic experiments, with the aim of identifying patterns and generating plausible conjectures
+The students used AI to explore connections with classical results in number theory. A key idea was to study how individual primes behave in each of the fields. Comparing their behavior across the fields helped the team decide whether a common algebra exists.
 
-2. **Informal mathematical reasoning:** Developing insights from experimentation into coherent, human-readable arguments, in the style of extended reasoning systems such as DeepThink
+## Results
 
-3. **Formal verification:** Translating successful arguments into fully rigorous, machine-checked proofs using proof assistants such as Lean, guided by tools similar to AlphaProof
+The students showed that every finite collection of imaginary quadratic fields can be embedded in a common quaternion division algebra. When the collection includes real quadratic fields, such an embedding is sometimes impossible.
 
-## Approach
+The team gave a criterion that covers both cases and developed a method for constructing the algebra whenever one exists.
 
-As a first stage, we will apply this pipeline to a set of classical problems in number theory, including results on sums of squares, quadratic forms, and the $u$-invariant of local and global fields. These benchmarks serve both as a training ground for deploying the methodology and as a means of evaluating its strengths and limitations, since the underlying results are well understood.
+## Summer 2026 poster
 
-Having calibrated the approach on these known cases, we will then turn to carefully selected open problems in less explored settings. In particular, we aim to investigate whether this framework can yield new insights for arithmetic questions over fields beyond the local and global fields, such as semi-global fields (for example, $\mathbb{C}((t))(x)$ and $\mathbb{Q}\_p(x)$), where similar questions are less well-understood and systematic exploration may be especially informative.
+[View the full poster (PDF)](poster.pdf)
 
-## Prerequisites
-
-Fields, Galois Theory.
+![Poster for Simultaneous Embeddings of Quadratic Fields into Quaternion Division Algebras](poster.jpg)

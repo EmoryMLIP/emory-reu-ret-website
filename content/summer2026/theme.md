@@ -6,8 +6,8 @@ columns : 2
 title : Theme
 ---
 
-#  Computational Science and AI for New Mathematics
+# Computational Science and AI for New Mathematics
 
-Harnessing the ever-growing capabilities of contemporary computing systems for pushing the boundaries of knowledge is a central theme in modern science. Success stories include modeling complex quantum-mechanical systems and high-fidelity fluid-dynamics simulations in medicine, aerospace dynamics, and meteorology. Notably, most computational methods are developed for numerical approximations of complex systems, leaving higher-level tasks, such as symbolic manipulations, theoretical derivations, and algorithmic design, to humans. However, with the remarkable performance of modern AI methods in high-level cognitive tasks such as natural language processing and image generation, many believe that higher-level mathematical tasks are also within the reach of computational science and AI.
+In the summer of 2026, eleven undergraduate students were mentored by Emory faculty on four projects in computational mathematics. The teams used AI to explore problems in cardiovascular modeling, number theory, shape optimization, and the calculus of variations.
 
-This theme explores the largely uncharted field of applying modern computational science and AI to discover new mathematics. In particular, the projects apply advanced machine learning techniques to search for counterexamples in challenging analytic problems, gain new insights for arithmetic questions in algebra and number theory, and find optimal mathematical structures for digital twins of dynamical systems.
+The [Summer 2026 issue of *In Sum*](https://online.flippingbook.com/view/863237774/), Emory’s mathematics magazine, is devoted to our REU program. Read the [highlights from the summer](../news/2026-summary/) or select a project below to see the team’s results and poster.
