@@ -1,7 +1,7 @@
 ---
 title: "Helly-Type Theorems"
 date: 2026-12-21
-draft: true
+draft: false
 featured: false
 weight: 40
 summary: "Students will study how intersection patterns among small groups of convex sets constrain the geometry of the entire family."

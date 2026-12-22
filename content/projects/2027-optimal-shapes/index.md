@@ -1,7 +1,7 @@
 ---
 title: "Paths to Optimal Shapes"
 date: 2026-12-21
-draft: true
+draft: false
 featured: false
 weight: 10
 summary: "Students will investigate how changes in the shape of a domain affect quantities such as the fundamental frequency of a vibrating membrane."

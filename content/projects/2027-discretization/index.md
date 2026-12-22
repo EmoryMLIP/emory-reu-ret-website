@@ -1,7 +1,7 @@
 ---
 title: "From Discretization to Proof"
 date: 2026-12-21
-draft: true
+draft: false
 featured: false
 weight: 20
 summary: "Students will investigate how finite-dimensional approximations can lead to rigorous proofs of functional inequalities and help identify counterexamples in the calculus of variations."

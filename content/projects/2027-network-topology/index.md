@@ -1,7 +1,7 @@
 ---
 title: "Impact of Network Topology on Dynamics"
 date: 2026-12-21
-draft: true
+draft: false
 featured: false
 weight: 30
 summary: "Students will study how the structure and size of a network influence synchronization among coupled oscillators."
