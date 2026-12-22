@@ -76,7 +76,7 @@ Close season Y (August to November):
 4. Add a recap post in `content/news/`.
 5. Set `tag` in `content/home/featured.md` to `"Summer Y"` once the project pages show results.
 6. Move Y under `past-years` in `menus.yaml` and raise the weights of the older years. Remove the season page's own menu entry if it has one.
-7. Mark applications as closed in `content/apply/index.md`, `content/news/Y-CfA.md` (text and `summary`), and `content/summerY/dates.md`. Remove the old application links.
+7. Mark applications as closed in `content/apply/index.md` and `content/summerY/dates.md`, and remove the old application link from the Apply page. Leave `content/news/Y-CfA.md` as published, because the news archive keeps past calls unchanged.
 
 Open season Y+1 (early December, only after funding is confirmed):
 
