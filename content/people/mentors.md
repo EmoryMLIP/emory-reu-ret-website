@@ -21,7 +21,7 @@ headless: true
 {{< person name="Talea Mayo" url="https://www.taleamayo.com/" photo="tmayo" >}}
 {{< person name="James Nagy" url="https://www.math.emory.edu/~nagy/" photo="jnagy" >}}
 {{< person name="Elizabeth Newman" url="https://elizabethnewman.owlstown.net/" photo="enewman" >}}
-{{< person name="Levon Nurbekyan" url="https://sites.google.com/view/lnurbek/home" >}}
+{{< person name="Levon Nurbekyan" url="https://sites.google.com/view/lnurbek/home" photo="lnurbekyan" >}}
 {{< person name="Lucas Onisk" url="https://sites.google.com/view/lucas-onisk/home" photo="lonisk" >}}
 {{< person name="Lars Ruthotto" url="https://www.math.emory.edu/~lruthot/" photo="lruthot" >}}
 {{< person name="Deependra Singh" url="https://deependra230.github.io/" >}}

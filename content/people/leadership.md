@@ -9,6 +9,6 @@ headless: true
 ---
 
 {{< people >}}
-{{< person name="Levon Nurbekyan" url="https://sites.google.com/view/lnurbek/home" >}}
+{{< person name="Levon Nurbekyan" url="https://sites.google.com/view/lnurbek/home" photo="lnurbekyan" >}}
 {{< person name="Matthias Chung" url="https://matthiaschung.github.io/emory-webpage/" photo="mchung" >}}
 {{< /people >}}

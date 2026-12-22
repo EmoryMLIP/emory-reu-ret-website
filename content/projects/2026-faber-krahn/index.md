@@ -1,29 +1,37 @@
 ---
-title: "AI-Assisted Exploration of the Polygonal Faber-Krahn Inequality"
-date: 2026-01-16
-featured: false
+title: "AI-Assisted Computational Investigation of the Pólya–Szegő Conjecture"
+date: 2026-08-07
+featured: true
 weight: 30
-summary: "This project uses AI-assisted methods to explore the polygonal Faber-Krahn inequality, which conjectures that among all n-gons of fixed area, the regular n-gon minimizes the first Dirichlet eigenvalue of the Laplacian."
+summary: "Extensive numerical experiments led the students to a conjecture about how the pitch of a drum changes as its shape becomes more regular."
 tags: ["Summer 2026"]
-# authors: []
 ---
 
-**Mentor:** Dr. Levon Nurbekyan
+Aleya Hadenfeldt, Allison Marty, and Scott Ruth were mentored by Levon Nurbekyan.
 
-## Overview
+## Deforming a polygon into a regular one
 
-This project focuses on the *polygonal Faber-Krahn inequality*, which conjectures that among all $n$-gons of fixed area, the regular $n$-gon minimizes the first Dirichlet eigenvalue of the Laplacian. The conjecture was introduced by Polya and Szego, who proved it for $n=3,4$ using Steiner symmetrization. For $n \ge 5$, however, these techniques break down, and the conjecture remains open.
+The fundamental frequency of a drum depends on its shape. The polygonal Pólya–Szegő conjecture predicts that among polygons of a given area with the same number of sides, the regular polygon has the lowest fundamental frequency.
 
-The goal of the project is to use AI-assisted methods to explore this problem both computationally and conceptually, with the aim of either identifying potential counterexamples or producing empirically supported conjectures and strategies that could inform future theoretical work.
+The students investigated how the fundamental frequency changes as a polygon is gradually deformed into a regular one. Using polar coordinates about a common center, they varied the radii and angles of the vertices simultaneously until the vertices were equally spaced on a circle. They adjusted the computed frequencies to compare polygons of equal area.
 
-## Computational Approach
+## Results
 
-For a broad range of values of $n$, we will numerically search for candidate optimal $n$-gons using a combination of gradient-based optimization and reinforcement learning, and subsequently leverage evolutionary coding agents in the spirit of AlphaEvolve to refine and extend these optimization strategies. The resulting large-scale experiments will either provide numerical evidence supporting the conjecture or identify configurations that warrant closer scrutiny.
+With the help of AI coding tools, the students carried out extensive numerical experiments. In some cases, the frequency appeared to increase during part of the deformation. Every such example started with a nonconvex polygon.
 
-## Analysis
+This observation led the students to conjecture that for a convex starting polygon, the frequency never increases during this deformation.
 
-In the absence of apparent counterexamples, we will use models with advanced reasoning capabilities, in the spirit of DeepThink, to analyze the numerical results at a higher level, seeking recurring patterns or structural features in the evolution of optimizing shapes that may suggest new geometric or analytical approaches to the problem.
+The students are now using mathematical analysis and further numerical experiments to investigate whether their conjecture holds for all convex polygons and what their findings might imply for other problems in shape optimization.
 
-## Prerequisites
+## Meet the team at JMM in Chicago
 
-A solid background in linear algebra, multivariable calculus, and basic numerical methods.
+The students plan to share their findings at the 2027 Joint Mathematics Meetings (JMM) in Chicago. If you’re attending, stop by to meet the team and hear about their latest results!
+
+**Thursday, January 14, 2027, from noon to 1:30 p.m.**\
+Hall D1, Level Three, Lakeside Center, McCormick Place
+
+## Summer 2026 poster
+
+[View the full poster (PDF)](poster.pdf)
+
+![Poster for AI-Assisted Computational Investigation of the Pólya–Szegő Conjecture](poster.jpg)

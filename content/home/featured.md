@@ -5,7 +5,6 @@ headless: true
 weight: 25
 
 title: Recent Projects
-<!-- subtitle: Learing from Images -->
 
 content:
   count: 0
@@ -15,7 +14,7 @@ content:
     exclude_featured: false
     exclude_future: false
     publication_type: ""
-    tag: "Summer 2025"
+    tag: "Summer 2026"
   offset: 0
   order: desc
   page_type: projects

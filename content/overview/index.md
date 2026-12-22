@@ -7,7 +7,7 @@ Despite its growing importance, the number of academic training opportunities in
 We have been running this program since the summer of 2021. Between 2021 and 2023, the site was held in conjunction with the Emory Research Experience for Teacher site and we hosted about a dozen in-service high school teachers.
 
 Our site emphasizes developing research and professional skills that enable participants to understand, conduct, and effectively communicate research in this booming area.
-Each summer, our site trains at least twelve undergraduates for eight weeks.
+Each summer, our site trains about twelve undergraduates for eight weeks.
 The participants are mentored by faculty members from the [Department of Mathematics](http://math.emory.edu/home/) and the [Department of Computer Science](http://cs.emory.edu/home/).
 
 We recruit students nationwide.
@@ -18,13 +18,14 @@ Our REU site introduces participants to the mathematical theory and computationa
 Our projects include various topics ranging from data assimilation to machine learning. 
 Guided by faculty mentors, undergraduate students work toward creating new mathematical insights and designing practical solutions. 
 
-Our site's activities will be centered around a common theme that differs each year:
+Our activities center on a common theme that changes each summer.
 
 - **2024**: Learning from Images
 - **2025**: Models meet Data
 - **2026**: Computational Science and AI for New Mathematics
+- **2027**: AI-Driven Mathematical Research (proposed, subject to funding)
 
-Within each theme, faculty mentors will pose at least four research problems tackled by one student team.
+Each team works with a faculty mentor on one research project.
 
 New insights of relevance to the broader scientific community will be created and disseminated in several ways, for example,
 
