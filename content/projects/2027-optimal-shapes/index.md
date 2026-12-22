@@ -14,7 +14,7 @@ tags: ["Summer 2027"]
 
 The fundamental frequency of a vibrating membrane depends on its shape. A classical problem in shape optimization is to find the polygon with the lowest fundamental frequency among all polygons of a given area with a prescribed number of sides.
 
-The polygonal Faber–Krahn and Saint-Venant conjectures predict that the regular polygon minimizes the first Dirichlet eigenvalue of the Laplacian and maximizes torsional rigidity, respectively. Recent preprints by [Wang](https://arxiv.org/abs/2611.22305), [Li](https://arxiv.org/abs/2611.27968), and [Bogosel, Bucur, and Fragalà](https://arxiv.org/abs/2611.24573) propose proofs of these conjectures.
+The polygonal Faber–Krahn and Saint-Venant conjectures predict that the regular polygon minimizes the first Dirichlet eigenvalue of the Laplacian and maximizes torsional rigidity, respectively. Recent preprints propose proofs of both conjectures ([Wang](https://arxiv.org/abs/2611.22305)), of Faber–Krahn ([Li](https://arxiv.org/abs/2611.27968)), and of Saint-Venant ([Bogosel, Bucur, and Fragalà](https://arxiv.org/abs/2611.24573)).
 
 ## Research Directions
 

@@ -18,7 +18,7 @@ A discretization replaces a function by finitely many variables. The resulting i
 
 ## Research Directions
 
-Possible directions include Poincaré-type inequalities and problems concerning convexity in the calculus of variations. A central example is Morrey’s conjecture in the planar case, which asserts that rank-one convexity implies quasiconvexity for functions of $2\times 2$ matrices. Recent developments include a [proposed proof in the planar case](https://arxiv.org/abs/1905.06571), [results for particular energies](https://arxiv.org/abs/2608.06367), and [counterexamples in higher dimensions](https://arxiv.org/abs/2608.03488).
+Possible directions include Poincaré-type inequalities and problems concerning convexity in the calculus of variations. A central example is Morrey’s conjecture in the planar case, which asks whether rank-one convexity implies quasiconvexity for functions of $2\times 2$ matrices. Recent developments include a [proposed proof in the planar case](https://arxiv.org/abs/1905.06571), [results for particular energies](https://arxiv.org/abs/2608.06367), and [counterexamples in higher dimensions](https://arxiv.org/abs/2608.03488).
 
 ## Approach
 

@@ -14,7 +14,7 @@ tags: ["Summer 2027"]
 
 Spontaneous synchronization occurs in systems ranging from flashing fireflies and firing neurons to arrays of Josephson junctions. This project will study how the connections between oscillators influence their collective behavior.
 
-In the Kuramoto model with identical oscillators, a network is globally synchronizing if almost every initial configuration converges to a state in which all phases agree. If each oscillator is connected to at least 75% of the others, synchronization is guaranteed. This bound was conjectured to be sharp. [Recent AI-assisted work](https://arxiv.org/abs/2612.25900) gives a sharp threshold of approximately 69.29%. Some of the networks approaching this threshold from below have as many as $10^{84}$ nodes.
+In the Kuramoto model with identical oscillators, a network is globally synchronizing if almost every initial configuration converges to a state in which all phases agree. If each oscillator is connected to at least 75% of the others, synchronization is guaranteed. This bound was conjectured to be sharp. [Recent AI-assisted work](https://arxiv.org/abs/2612.25900) gives a sharp threshold of approximately 69.29%. One [construction](https://arxiv.org/abs/2610.21271) approaching this threshold from below uses more than $9\times 10^{84}$ nodes.
 
 ## Research Directions
 

@@ -17,7 +17,7 @@ Morrey’s conjecture in the plane concerns whether a simpler test, called rank-
 
 ## Results
 
-Finding a single deformation that lowers the energy would give a counterexample to the conjecture. Ruling out that possibility is harder, since there are infinitely many ways to deform the sheet.
+Finding a single deformation that lowers the energy would show that the simpler test does not suffice. Ruling out that possibility is harder, since there are infinitely many ways to deform the sheet.
 
 The students used sums of squares to test whole families of deformations at once. For the cases they studied, they expressed the change in energy as a sum of nonnegative terms. They verified these identities using exact arithmetic, ruling out counterexamples within those families.
 
