@@ -5,10 +5,11 @@ columns : 2
 title : Important Dates
 ---
 
-**The summer 2027 program is contingent upon NSF funding.** The following dates are tentative.
+**The summer 2027 program is contingent upon NSF funding.** The program dates below are tentative.
 
 | Date | Event |
 | -----| ----- |
+| March 1, 2027 | Application deadline |
 | June 14, 2027 | First day of the on-campus program |
 | August 6, 2027 | Last day of the on-campus program |
 

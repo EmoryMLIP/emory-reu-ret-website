@@ -6,6 +6,6 @@ columns: 2
 headless: false
 menu:
   main:
-    name: Summer 2027
+    name: "2027"
     weight: 33
 ---

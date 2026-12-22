@@ -9,7 +9,7 @@ widget: blank
 
 Our proposed theme for summer 2027 is *AI-Driven Mathematical Research*. Twelve undergraduate students would work in four teams of three on projects in shape optimization, the calculus of variations, network dynamics, and discrete geometry.
 
-**The program is contingent upon NSF funding.** Please review the [four project descriptions](../summer2027/#projects) before indicating your project preferences on the application. See [NSF ETAP](https://etap.nsf.gov/award/8673/opportunity/12464) for application instructions and deadlines.
+**The program is contingent upon NSF funding.** Please review the [four project descriptions](../summer2027/#projects) before indicating your project preferences on the application. See [NSF ETAP](https://etap.nsf.gov/award/8673/opportunity/12464) for application instructions. **The application deadline is March 1, 2027.**
 
 For questions about the program, please contact Dr. Levon Nurbekyan at [levon.nurbekyan@emory.edu](mailto:levon.nurbekyan@emory.edu).
 
